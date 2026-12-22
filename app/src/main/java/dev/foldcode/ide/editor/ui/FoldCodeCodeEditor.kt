@@ -325,7 +325,7 @@ private class FoldCodeSoraView(context: Context, private val fileName: String) :
         // Sora's own scale gesture competes with desktop mouse-wheel scrolling
         // and briefly compresses the text before scrolling. DeX uses the
         // explicit Ctrl+wheel callback below instead.
-        isScalable = false
+        isScalable = true
         setScrollBarEnabled(false)
         colorScheme = TextMateColorScheme.create(ThemeRegistry.getInstance()).apply {
             setColor(io.github.rosemoe.sora.widget.schemes.EditorColorScheme.WHOLE_BACKGROUND, Color.rgb(24, 26, 31))
